@@ -3,23 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Agentes de IA para o WhatsApp de pequenos negócios. Responda dúvidas, organize pedidos de orçamento e encaminhe conversas para sua equipe com a Pineli Digital.">
+  <meta name="description" content="Veja como um agente de IA da Pineli Digital atende pelo WhatsApp, envia fotos do catálogo, consulta horários e registra pedidos no CRM da sua empresa.">
   <meta name="theme-color" content="#f8f8f2">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Pineli Digital | Seu agente de IA no WhatsApp">
+  <meta property="og:description" content="Do pedido de orçamento à reunião marcada. Assista à demonstração de 30 segundos.">
+  <meta property="og:url" content="https://pinelidigital.com.br/">
+  <meta property="og:image" content="https://pinelidigital.com.br/media/forma-trofeus-capa.webp">
   <link rel="canonical" href="https://pinelidigital.com.br/">
   <link rel="icon" type="image/webp" href="./pineli-digital.webp">
   <link rel="stylesheet" href="./brand/site.css">
+  <script src="./brand/video.js" defer></script>
   <title>Pineli Digital | Agentes de IA para WhatsApp</title>
 </head>
 <body id="inicio">
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="masthead">
-    <div class="wrap masthead-inner">
+    <div class="wrap nav-row">
       <a class="brand" href="#inicio" aria-label="Pineli Digital, início">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>pineli<span class="brand-digital">digital</span></span>
+        <span class="brand-mark" aria-hidden="true"></span><span>pineli<span class="brand-digital">digital</span></span>
       </a>
       <nav aria-label="Navegação principal">
-        <a href="#solucoes">Soluções</a>
+        <a href="#demonstracao">Demonstração</a>
+        <a href="#solucoes">Como funciona</a>
         <a href="#contato">Contato</a>
         <a class="portal-link" href="https://api-staging-b36dcbe0.up.railway.app/portal/">Área do cliente</a>
       </nav>
@@ -27,65 +34,79 @@
   </header>
 
   <main id="conteudo">
-    <section class="wrap hero" aria-labelledby="titulo">
+    <section class="hero wrap" aria-labelledby="titulo">
       <div class="hero-copy">
-        <p class="audience">Para pequenos negócios</p>
-        <h1 id="titulo">Seu agente de IA no <em>WhatsApp.</em></h1>
-        <p class="intro">Responda dúvidas, organize pedidos de orçamento e chame sua equipe quando a conversa precisar de uma pessoa.</p>
+        <p class="eyebrow">Para pequenos negócios</p>
+        <h1 id="titulo">Seu agente de IA <em>no WhatsApp.</em></h1>
+        <p class="intro">Você define as regras. O agente entende o pedido, envia fotos do seu catálogo e marca a reunião direto na sua agenda.</p>
         <div class="actions">
+          <a class="button primary commercial-link" href="https://wa.me/5562996962178">Pedir uma demonstração</a>
           <a class="button lab-link" aria-describedby="lab-access" href="https://api-staging-b36dcbe0.up.railway.app/portal-demo/">Testar o agente</a><small class="access-note" id="lab-access">O teste requer acesso da equipe Pineli.</small>
-          <a class="button commercial-link" href="https://wa.me/5562996962178">Conversar pelo WhatsApp</a>
         </div>
       </div>
-
-      <figure class="conversation" aria-labelledby="exemplo">
-        <figcaption id="exemplo"><span class="chat-icon" aria-hidden="true"></span>Exemplo de conversa</figcaption>
-        <div class="exchange">
-          <div class="message client">
-            <span class="speaker">Cliente</span>
-            <p>Oi! Vocês fazem orçamento?</p>
-          </div>
-          <div class="message agent">
-            <span class="speaker">Agente de IA</span>
-            <p>Fazemos, sim! Qual serviço você procura e para quando precisa?</p>
-          </div>
+      <figure class="film" id="demonstracao" aria-labelledby="film-caption">
+        <div class="player" data-demo-player>
+          <video id="filme" controls playsinline preload="none" width="1920" height="1080"
+                 poster="./media/forma-trofeus-capa.webp" aria-label="Demonstração do agente da Forma Troféus no WhatsApp">
+            <source src="./media/forma-trofeus-30s.mp4" type="video/mp4">
+            <track kind="captions" src="./media/forma-trofeus-pt-BR.vtt" srclang="pt-BR" label="Português (Brasil)">
+            <a href="./media/forma-trofeus-30s.mp4">Abrir vídeo em MP4</a>
+          </video>
+          <button class="film-cover" type="button" hidden aria-controls="filme" aria-label="Reproduzir a demonstração da Forma Troféus, 30 segundos">
+            <span class="cover-content">
+              <span class="cover-title">Do primeiro oi<br>à reunião.</span>
+              <span class="play-line"><span class="play-disc" aria-hidden="true"></span>Assistir <span class="duration">· 30 s</span></span>
+            </span>
+          </button>
         </div>
-        <p class="handoff"><span class="turn-icon" aria-hidden="true">↳</span> Com os detalhes em mãos, a equipe prepara a proposta.</p>
+        <figcaption id="film-caption">Forma Troféus <span>· Ateliê fictício</span></figcaption>
+        <details class="transcript">
+          <summary>Ler transcrição</summary>
+          <p>A dona do ateliê conecta catálogo, agenda e CRM. Ela orienta o agente a enviar fotos do catálogo e a oferecer apenas horários livres.</p>
+          <p>Bia envia o desenho de um corredor e pede 30 troféus para uma corrida. O agente mostra a foto do modelo Sprint. Bia gosta e pede uma reunião.</p>
+          <p>O agente oferece quinta-feira às 14h ou às 16h. Bia escolhe 14h e recebe a confirmação. A reunião fica salva no CRM.</p>
+        </details>
       </figure>
     </section>
 
-    <section class="services" id="solucoes" aria-labelledby="solucoes-titulo">
-      <div class="wrap services-inner">
-        <h2 id="solucoes-titulo">O que seu agente pode fazer</h2>
-        <dl class="service-list">
-          <div>
-            <dt>Responder dúvidas frequentes</dt>
-            <dd>Informe horários, localização e serviços com as respostas da sua empresa.</dd>
+    <section class="workflow" id="solucoes" aria-labelledby="fluxo-titulo">
+      <div class="wrap work-grid">
+        <div class="work-copy">
+          <p class="eyebrow">Como funciona</p>
+          <h2 id="fluxo-titulo">Você escolhe como o agente atende.</h2>
+          <div class="questions">
+            <details name="fluxo" open>
+              <summary>Quais regras ele segue?</summary>
+              <p>Defina o que perguntar e o que oferecer. Num ateliê, por exemplo, o agente pode pedir quantidade e referência antes de sugerir um modelo.</p>
+            </details>
+            <details name="fluxo">
+              <summary>O que ele faz com as ferramentas?</summary>
+              <p>Com as conexões configuradas, ele consulta o catálogo, oferece horários livres e registra no CRM o que ficou combinado com o cliente.</p>
+            </details>
+            <details name="fluxo">
+              <summary>Quando minha equipe entra?</summary>
+              <p>Você define quais pedidos precisam de uma pessoa. Quando o cliente pede atendimento humano, o agente encaminha a conversa para sua equipe.</p>
+            </details>
           </div>
-          <div>
-            <dt>Organizar pedidos de orçamento</dt>
-            <dd>Reúna informações como o serviço desejado, a quantidade e o prazo para a equipe preparar a proposta.</dd>
-          </div>
-          <div>
-            <dt>Encaminhar a conversa</dt>
-            <dd>Quando o cliente pedir para falar com uma pessoa, direcione a conversa à sua equipe.</dd>
-          </div>
-        </dl>
+        </div>
+        <img class="studio-photo" src="./media/atelie.webp" alt="Dona de um ateliê organizando um troféu na bancada de trabalho." width="900" height="675" loading="lazy" decoding="async">
       </div>
     </section>
   </main>
 
   <footer id="contato" aria-labelledby="contato-titulo">
-    <div class="wrap footer-inner">
+    <div class="wrap contact-grid">
       <div>
-        <h2 id="contato-titulo">Converse com a Pineli.</h2>
-        <p>Conte como funciona o atendimento da sua empresa.</p>
+        <p class="eyebrow">Fale com a Pineli</p>
+        <h2 id="contato-titulo">Como seus clientes costumam <em>pedir um orçamento?</em></h2>
+        <p class="contact-copy">Traga um exemplo. Vamos conversar sobre como o agente poderia atender esse pedido na sua empresa.</p>
       </div>
-      <div class="footer-links">
-        <a href="https://wa.me/5562996962178">WhatsApp +55 62 99696-2178 <span aria-hidden="true">↗</span></a>
-        <a href="mailto:pinelidigital@outlook.com">pinelidigital@outlook.com</a>
+      <div class="contact-links">
+        <a class="button contact-button" href="https://wa.me/5562996962178">Conversar pelo WhatsApp</a>
+        <a class="email" href="mailto:pinelidigital@outlook.com">pinelidigital@outlook.com</a>
       </div>
     </div>
+    <div class="wrap colophon"><a class="brand" href="#inicio" aria-label="Pineli Digital, início"><span class="brand-mark" aria-hidden="true"></span><span>pineli<span class="brand-digital">digital</span></span></a><a href="https://wa.me/5562996962178">+55 62 99696-2178</a></div>
   </footer>
 </body>
 </html>
